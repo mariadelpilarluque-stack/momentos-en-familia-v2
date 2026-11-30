@@ -1,0 +1,16 @@
+MOMENTOS EN FAMILIA · VERSIÓN 2 (mejoras tras el testeo)
+Grupo 1 · Creatividad e Innovación · UTP · Rupa-Rupa, Tingo María
+
+Archivos de esta carpeta (se suben a GitHub Pages):
+  index.html            La app completa (pantallas, actividades, ilustraciones).
+  config.js             Aquí se pega el enlace /exec de Apps Script.
+  manifest.webmanifest  Nombre, colores e íconos para instalarla en el celular.
+  sw.js                 Hace que la app abra rápido y muestra los avisos de cierre.
+  icons/                Íconos de la app.
+
+El backend está en Code.gs (va en Google Apps Script, no en GitHub).
+La guía paso a paso está en GUIA_PUBLICACION.
+
+Enlaces útiles:
+  .../?demo     abre la app con una familia de ejemplo (solo si config.js está vacío).
+  .../?f=ID     enlace de invitación para la pareja (lo genera la app en Familia → Juntos).
